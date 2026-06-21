@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 1: Fictional vs Non-fictional Narrative | Ask2Learn</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .toc-list { list-style: none; padding: 0; }
+    .toc-list li { border-bottom: 1px solid var(--parchment-dark); }
+    .toc-list a {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: .5rem .25rem; font-size: .85rem; color: var(--ink-mid);
+      transition: var(--transition);
+    }
+    .toc-list a:hover { color: var(--gold); padding-left: .4rem; }
+    .toc-list .num { color: var(--ink-light); font-size: .75rem; }
+    .key-term {
+      display: inline-block; background: rgba(201,168,76,.1); color: #7A5C10;
+      border: 1px solid rgba(201,168,76,.25); border-radius: 4px;
+      padding: .05rem .45rem; font-size: .85rem; font-weight: 500;
+    }
+    .chapter-nav {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 1rem; margin-top: 2.5rem; padding-top: 1.5rem;
+      border-top: 1px solid var(--parchment-dark);
+    }
+    .chapter-nav a {
+      display: flex; align-items: center; gap: .5rem;
+      padding: .7rem 1.2rem; border-radius: var(--radius);
+      font-size: .85rem; font-weight: 600;
+      background: var(--white); border: 1.5px solid var(--parchment-dark);
+      color: var(--ink-mid); transition: var(--transition);
+    }
+    .chapter-nav a:hover { border-color: var(--gold); color: var(--navy); }
+    .chapter-nav .disabled { opacity: .35; pointer-events: none; }
+    .chapter-badge {
+      display: inline-flex; align-items: center; gap: .4rem;
+      background: rgba(201,168,76,.15); color: #C084FC;
+      padding: .3rem .8rem; border-radius: 999px;
+      font-size: .75rem; font-weight: 700; letter-spacing: .04em;
+      margin-bottom: .75rem;
+    }
+    .scholar-box {
+      background: linear-gradient(135deg, rgba(13,27,42,.04), rgba(13,27,42,.01));
+      border: 1px solid rgba(13,27,42,.12);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      margin: 1rem 0;
+    }
+    .scholar-box .label {
+      font-size: .7rem; font-weight: 700; letter-spacing: .08em;
+      text-transform: uppercase; color: var(--navy); margin-bottom: .3rem;
+    }
+    .compare-table {
+      width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .88rem;
+    }
+    .compare-table th {
+      background: var(--navy); color: var(--gold);
+      padding: .6rem .9rem; text-align: left; font-weight: 600; font-size: .8rem;
+    }
+    .compare-table td {
+      padding: .6rem .9rem; border-bottom: 1px solid var(--parchment-dark);
+      color: var(--ink-mid); vertical-align: top;
+    }
+    .compare-table tr:nth-child(even) td { background: var(--parchment); }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-brand"><img src="../assets/logo.png" alt="Ask2Learn logo" class="nav-logo"> Ask2Learn <span>Fictional &amp; Non-fictional Narrative</span></div>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="chapter1.html" class="active">Notes</a></li>
+    <li><a href="../short-questions/sq.html">Short Q</a></li>
+    <li><a href="../long-questions/lq.html">Long Q</a></li>
+    <li><a href="../mcqs/mcqs.html">MCQs</a></li>
+  </ul>
+  <div class="nav-toggle"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="breadcrumb">
+  <a href="../index.html">Home</a><span class="sep">/</span>
+  <a href="chapter1.html">Notes</a><span class="sep">/</span>
+  <span class="current">Chapter 1</span>
+</div>
+
+<div class="page-header">
+  <p class="eyebrow">Chapter 1 of 8 · Section I — Theory</p>
+  <h1>Fictional vs Non-fictional Narrative</h1>
+  <p>Foundational definitions, theoretical distinctions, and the philosophical boundary between invented and real narrative</p>
+</div>
+
+<div class="container">
+  <div class="page-body">
+    <div class="layout-sidebar">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-card">
+          <h4>All Chapters</h4>
+          <nav class="sidebar-nav">
+            <a href="chapter1.html" class="active">1. Fiction vs Non-fiction</a>
+            <a href="chapter2.html">2. Forms of Fictional Prose</a>
+            <a href="chapter3.html">3. Elements of Fiction</a>
+            <a href="chapter4.html">4. Novel &amp; Its Genres</a>
+            <a href="chapter5.html">5. Forms of Non-fiction</a>
+            <a href="chapter6.html">6. Novels Studied</a>
+            <a href="chapter7.html">7. Short Stories Studied</a>
+            <a href="chapter8.html">8. Essays Studied</a>
+          </nav>
+        </div>
+        <div class="sidebar-card">
+          <h4>In This Chapter</h4>
+          <nav class="sidebar-nav">
+            <ul class="toc-list">
+              <li><a href="#intro">1.1 Introduction <span class="num">→</span></a></li>
+              <li><a href="#fictional-def">1.2 Fictional Narrative <span class="num">→</span></a></li>
+              <li><a href="#nonfictional-def">1.3 Non-fictional Narrative <span class="num">→</span></a></li>
+              <li><a href="#distinctions">1.4 Key Distinctions <span class="num">→</span></a></li>
+              <li><a href="#blurred">1.5 The Blurred Boundary <span class="num">→</span></a></li>
+              <li><a href="#why-matters">1.6 Why This Matters <span class="num">→</span></a></li>
+              <li><a href="#summary">1.7 Chapter Summary <span class="num">→</span></a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="sidebar-card">
+          <h4>Quick Links</h4>
+          <nav class="sidebar-nav">
+            <a href="../short-questions/sq.html">✍️ Short Questions</a>
+            <a href="../long-questions/lq.html">📝 Long Questions</a>
+            <a href="../mcqs/mcqs.html">🧠 MCQ Quiz</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main>
+
+        <div id="intro" class="note-section">
+          <span class="chapter-badge">📖 Chapter 1</span>
+          <h2>1.1 Introduction</h2>
+          <p>Every piece of writing a reader encounters falls, broadly, into one of two great families of narrative: the <strong>fictional</strong> and the <strong>non-fictional</strong>. This distinction is not a modern invention — it stretches back to Aristotle's <em>Poetics</em>, where he separated history (which tells "what has happened") from poetry, or imaginative literature (which tells "what may happen," that is, what is possible according to probability or necessity). Aristotle's insight remains the seed of the entire distinction we study in this chapter: history and non-fiction are bound to the actual; fiction is bound to the possible.</p>
+          <p>Understanding this distinction is the single most important theoretical foundation of ENG-201. Almost every other concept in this course — point of view, characterization, theme, the forms of the novel, the forms of the essay — depends on first understanding whether a text is operating within the fictional mode or the non-fictional mode, because the two modes carry different obligations to the reader, different relationships to truth, and different aesthetic strategies.</p>
+          <p>This chapter develops a precise, examinable definition of both categories, lays out the criteria by which texts are sorted into one or the other, and — crucially for a university-level treatment — interrogates the limits of the distinction itself. As we shall see in Section 1.5, the boundary between fiction and non-fiction is not as stable as introductory treatments suggest, and a sophisticated answer in examination should always acknowledge this nuance.</p>
+
+          <div class="diagram-wrap">
+            <div class="diagram-label">Diagram — The Narrative Spectrum</div>
+            <svg viewBox="0 0 680 200" role="img">
+              <title>The narrative spectrum from pure fact to pure invention</title>
+              <desc>A horizontal spectrum showing non-fictional narrative forms such as history, biography, and reportage anchored at the factual end, fictional narrative forms such as the novel and short story anchored at the invented end, with creative non-fiction and autofiction occupying the contested middle ground.</desc>
+              <defs>
+                <marker id="arrowc1a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+              </defs>
+              <line x1="50" y1="70" x2="630" y2="70" stroke="#A855F7" stroke-width="2" marker-end="url(#arrowc1a)"/>
+              <circle cx="80" cy="70" r="6" fill="#34D399"/>
+              <circle cx="340" cy="70" r="6" fill="#F472B6"/>
+              <circle cx="600" cy="70" r="6" fill="#F8FAFC"/>
+              <text x="80" y="105" text-anchor="middle" font-size="13" font-weight="600" fill="#34D399">Non-fiction</text>
+              <text x="80" y="122" text-anchor="middle" font-size="10.5" fill="#9B9DB8">History, biography</text>
+              <text x="80" y="137" text-anchor="middle" font-size="10.5" fill="#9B9DB8">reportage</text>
+              <text x="340" y="105" text-anchor="middle" font-size="13" font-weight="600" fill="#F472B6">Contested middle</text>
+              <text x="340" y="122" text-anchor="middle" font-size="10.5" fill="#9B9DB8">Creative non-fiction</text>
+              <text x="340" y="137" text-anchor="middle" font-size="10.5" fill="#9B9DB8">autofiction, memoir</text>
+              <text x="600" y="105" text-anchor="middle" font-size="13" font-weight="600" fill="#F8FAFC">Fiction</text>
+              <text x="600" y="122" text-anchor="middle" font-size="10.5" fill="#9B9DB8">Novel, novella</text>
+              <text x="600" y="137" text-anchor="middle" font-size="10.5" fill="#9B9DB8">short story</text>
+              <text x="80" y="40" text-anchor="middle" font-size="10.5" fill="#34D399" font-weight="600">bound to the actual</text>
+              <text x="600" y="40" text-anchor="middle" font-size="10.5" fill="#F8FAFC" font-weight="600">bound to the possible</text>
+            </svg>
+          </div>
+        </div>
+
+        <div id="fictional-def" class="note-section">
+          <h2>1.2 Fictional Narrative: A Formal Definition</h2>
+          <p>A <span class="key-term">fictional narrative</span> is a prose composition in which the events, characters, and (frequently) the setting are products of the author's imagination. The defining criterion is not that fiction contains no truth — indeed, fiction often communicates psychological, moral, or social truths more powerfully than factual writing — but that its propositional content is not subject to a truth-claim in the way a newspaper report or a historical chronicle is. When Golding writes that a group of boys descend into savagery on an island, he is not asserting that this event occurred; he is constructing an imagined scenario through which a thesis about human nature can be explored.</p>
+
+          <h3>1.2.1 Core Characteristics of Fiction</h3>
+          <ul>
+            <li><strong>Invented content:</strong> Events, characters, and often settings are created rather than reported, even when inspired by real experience (a process literary theorists call "transmutation" of lived material into art).</li>
+            <li><strong>Suspension of disbelief:</strong> Coleridge's famous phrase describes the reader's willing acceptance of the fictional premise in exchange for imaginative and emotional engagement.</li>
+            <li><strong>Mimetic and didactic potential:</strong> Fiction can imitate (mimesis) lived experience while also instructing or revealing (didaxis) — Golding's allegory is simultaneously a gripping adventure narrative and a philosophical argument about innate evil.</li>
+            <li><strong>Authorial freedom:</strong> The author bears no obligation to factual accuracy, though internal consistency (a coherent "storyworld") is still expected.</li>
+            <li><strong>Aesthetic shaping:</strong> Events are selected, compressed, and arranged for artistic effect — what Aristotle called <em>plot</em> (mythos) as opposed to mere chronicle.</li>
+          </ul>
+
+          <h3>1.2.2 The Forms Fiction Takes</h3>
+          <p>At the prose level — the level relevant to this course — fiction principally takes three forms, distinguished primarily by length and the corresponding scope of development they allow: the <strong>novel</strong>, the <strong>novella</strong>, and the <strong>short story</strong>. These are treated in full depth in Chapter 2. For now, note simply that length is not a trivial or merely quantitative distinction — it determines what kind of plot, characterization, and thematic complexity a text can sustain. A short story cannot develop a protagonist across decades the way a novel like <em>Moth Smoke</em> can; it must instead achieve what Poe called "unity of effect," a single concentrated impression achieved through economy.</p>
+
+          <div class="highlight-box">
+            <div class="label">⭐ Examiner Favourite</div>
+            <p>"Define fictional narrative and explain its primary purpose" is one of the most consistently repeated short questions across FBISE, Punjab Board, and affiliated BISE papers. A complete answer must include: (1) the definition centred on invented content, (2) at least one named theorist or concept (Aristotle's mimesis, Coleridge's suspension of disbelief), and (3) the named forms (novel, novella, short story).</p>
+          </div>
+        </div>
+
+        <div id="nonfictional-def" class="note-section">
+          <h2>1.3 Non-fictional Narrative: A Formal Definition</h2>
+          <p>A <span class="key-term">non-fictional narrative</span> is a prose composition that makes a truth-claim about real people, events, or ideas, and for which the author bears responsibility for factual accuracy. Non-fiction does not preclude artistry — indeed, the personal essay and the literary memoir are among the most stylistically refined forms in the English tradition — but it operates under what literary theorist Philippe Lejeune termed an <strong>"autobiographical pact"</strong> (or, more broadly, a referential pact): an implicit contract with the reader that what is described corresponds to an external reality.</p>
+
+          <h3>1.3.1 Core Characteristics of Non-fiction</h3>
+          <ul>
+            <li><strong>Referentiality:</strong> Statements can, in principle, be checked against external reality, documentary evidence, or testimony.</li>
+            <li><strong>Authorial accountability:</strong> The writer is answerable for accuracy; deliberate fabrication presented as fact constitutes a breach of the genre's contract (and, in journalism, an ethical violation).</li>
+            <li><strong>Variable subjectivity:</strong> Non-fiction is not synonymous with objectivity. The personal essay (e.g. Orwell's "Shooting an Elephant") is deeply subjective in voice while remaining non-fictional in its referential claim.</li>
+            <li><strong>Reflective and argumentative purpose:</strong> Much non-fiction exists to inform, persuade, record, or reflect — purposes distinct from, though not always exclusive of, fiction's exploratory and aesthetic aims.</li>
+          </ul>
+
+          <h3>1.3.2 The Forms Non-fiction Takes</h3>
+          <p>This course identifies five principal forms of non-fictional narrative: the <strong>essay</strong> (in its personal, critical, and nature sub-types), <strong>biography and autobiography</strong>, the <strong>travelogue</strong>, the <strong>memoir</strong>, and <strong>creative non-fiction</strong>. These are explored fully in Chapter 5. Each form negotiates the balance between factual obligation and literary technique differently — the memoir, for instance, permits far more selective and impressionistic treatment of memory than a formal biography would.</p>
+
+          <div class="examiner-tip">
+            <div class="label">🎯 Examiner Tip</div>
+            <p>Do not define non-fiction as "writing without style" or "boring factual writing." University-level answers should explicitly state that non-fiction can be highly stylised and subjective (cite Orwell or Sontag) while still being non-fictional, because the defining criterion is the truth-claim, not the absence of craft.</p>
+          </div>
+        </div>
+
+        <div id="distinctions" class="note-section">
+          <h2>1.4 Key Distinctions Between Fiction and Non-fiction</h2>
+          <p>The table below consolidates the major axes along which fictional and non-fictional narrative differ. Students should be able to reproduce at least four of these distinctions, with one supporting example each, for both short and long examination questions.</p>
+
+          <table class="compare-table">
+            <tr><th>Criterion</th><th>Fictional Narrative</th><th>Non-fictional Narrative</th></tr>
+            <tr><td><strong>Truth-claim</strong></td><td>None — content is invented, though it may express deeper truths symbolically</td><td>Present — content corresponds to verifiable reality</td></tr>
+            <tr><td><strong>Authorial responsibility</strong></td><td>Internal consistency of the storyworld; no factual obligation</td><td>Accuracy and honesty toward source material and lived experience</td></tr>
+            <tr><td><strong>Primary purpose</strong></td><td>Aesthetic exploration, entertainment, symbolic insight into human experience</td><td>Information, argument, reflection, documentation</td></tr>
+            <tr><td><strong>Reader's contract</strong></td><td>"Suspension of disbelief" (Coleridge)</td><td>"Referential/autobiographical pact" (Lejeune)</td></tr>
+            <tr><td><strong>Characteristic forms</strong></td><td>Novel, novella, short story</td><td>Essay, biography, travelogue, memoir</td></tr>
+            <tr><td><strong>Typical POV use</strong></td><td>Flexible — first, third limited, omniscient, even unreliable</td><td>Predominantly first person (essay, memoir) or controlled third (biography)</td></tr>
+            <tr><td><strong>Relationship to time</strong></td><td>Author has total control — can compress, expand, or reorder freely</td><td>Constrained by the actual sequence of events, though selection and emphasis remain available</td></tr>
+          </table>
+
+          <div class="scholar-box">
+            <div class="label">Theoretical Note</div>
+            <p>Aristotle's distinction in the <em>Poetics</em> remains foundational: history narrates "what has happened," a record of the particular and contingent, while poetry (his term for imaginative literature) narrates "what may happen" according to probability or necessity — the universal. This is why Aristotle considered poetry "more philosophical" than history: fiction, freed from the obligation to report the merely actual, can construct situations that reveal general truths about human character and choice.</p>
+          </div>
+        </div>
+
+        <div id="blurred" class="note-section" style="border-left-color: var(--rose)">
+          <h2>1.5 The Blurred Boundary: Creative Non-fiction and Autofiction</h2>
+          <p>A genuinely university-level treatment of this topic cannot stop at a clean binary. In contemporary literary practice, the line between fiction and non-fiction is frequently and deliberately destabilised. Two developments are particularly important for ENG-201 students to understand:</p>
+
+          <h3>1.5.1 Creative Non-fiction</h3>
+          <p><strong>Creative non-fiction</strong> applies literary techniques — scene-setting, dialogue reconstruction, figurative language, narrative pacing — to factual material. Susan Sontag's <em>Illness as Metaphor</em>, studied in Chapter 8, is an instructive example: it is rigorously argumentative and grounded in real medical and cultural history, yet its prose deploys rhetorical and stylistic devices more commonly associated with literary fiction. The genre asks readers to accept literary shaping of fact without surrendering the underlying truth-claim.</p>
+
+          <h3>1.5.2 Autofiction</h3>
+          <p><strong>Autofiction</strong> (a term coined by French novelist Serge Doubrovsky in 1977) names texts that blend autobiographical material with fictional invention, often using the author's own name for a protagonist whose experiences nonetheless diverge from documented fact. Such texts deliberately frustrate Lejeune's "autobiographical pact," forcing readers to hold both registers — fiction and non-fiction — simultaneously.</p>
+
+          <h3>1.5.3 Implications for This Course</h3>
+          <p>Even the novels studied in this course are not free of this tension. Mohsin Hamid's <em>Moth Smoke</em> (Chapter 6), though formally a novel, is set against precisely dated real historical events — Pakistan's nuclear tests of May 1998 — and depicts social and economic conditions in Lahore with documentary specificity. This grounding in verifiable history does not make the novel non-fictional (Daru, Ozi, and Mumtaz remain invented characters), but it illustrates how fictional narrative routinely borrows the authority and texture of the real. A strong answer in long-question format should be able to discuss this kind of border case.</p>
+
+          <div class="examiner-tip">
+            <div class="label">🎯 Examiner Tip</div>
+            <p>For 10-mark questions asking you to "discuss the distinction" or "evaluate whether the fiction/non-fiction binary is absolute," always devote your final paragraph to this blurred boundary. Examiners at the university level specifically reward students who move beyond a simple two-column definition and demonstrate awareness of contested or hybrid cases.</p>
+          </div>
+        </div>
+
+        <div id="why-matters" class="note-section">
+          <h2>1.6 Why This Distinction Matters for Literary Study</h2>
+          <p>Beyond the examination hall, this distinction governs how we read. When we open a non-fictional essay such as Mill's "On Liberty," we evaluate its claims as we would any argument — for logical coherence, evidentiary support, and persuasive force. When we open a fictional novel such as <em>Lord of the Flies</em>, we do not ask "did this literally happen?" but rather "what does this invented scenario reveal about civilisation, power, and human nature?" The interpretive questions we bring to a text are conditioned by which side of the fiction/non-fiction divide it occupies.</p>
+          <p>This is also why genre misclassification is a serious critical error. Reading a memoir as though it were straightforward, unmediated fact ignores the selective and constructed nature of memory; reading a postmodern novel like <em>Moth Smoke</em> as though its multiple narrators were simply unreliable witnesses to be cross-examined for "the truth" misses the novel's deliberate point — that in a corrupt social system, truth itself becomes a contested, class-inflected commodity.</p>
+        </div>
+
+        <div id="summary" class="note-section" style="border-left-color: var(--sage)">
+          <h2>1.7 Chapter Summary</h2>
+          <ul>
+            <li>Fictional narrative is defined by invented content and the absence of a truth-claim; its purpose is aesthetic, exploratory, and often symbolically truthful despite being factually invented.</li>
+            <li>Non-fictional narrative is defined by a referential truth-claim and authorial accountability to fact; it can nonetheless be highly stylised and subjective.</li>
+            <li>Aristotle's <em>Poetics</em> provides the foundational theoretical distinction: history (the particular, the actual) versus poetry (the universal, the possible).</li>
+            <li>Coleridge's "suspension of disbelief" and Lejeune's "autobiographical/referential pact" describe the differing contracts each mode makes with the reader.</li>
+            <li>The boundary is not absolute: creative non-fiction and autofiction deliberately blend the two modes, and even canonical novels (e.g. <em>Moth Smoke</em>) borrow heavily from documented historical reality.</li>
+            <li>This foundational distinction shapes how every subsequent concept in ENG-201 — POV, characterization, theme, genre — should be analysed.</li>
+          </ul>
+        </div>
+
+        <div class="chapter-nav">
+          <span class="disabled">← Previous Chapter</span>
+          <a href="chapter2.html">Chapter 2: Forms of Fictional Prose →</a>
+        </div>
+
+      </main>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <strong>Ask2Learn</strong> · Chapter 1 of 8 · Fictional &amp; Non-fictional Narrative
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
